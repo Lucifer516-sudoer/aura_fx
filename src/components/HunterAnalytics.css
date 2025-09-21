@@ -1,0 +1,266 @@
+/* HunterAnalytics Component Styles */
+.hunter-analytics {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Status Overview */
+.status-overview {
+  background: linear-gradient(135deg, rgba(127, 90, 240, 0.1), rgba(255, 215, 0, 0.05));
+}
+
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.status-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.group-title {
+  color: var(--color-mana-purple);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 5px var(--color-mana-purple);
+  border-bottom: 1px solid rgba(127, 90, 240, 0.3);
+  padding-bottom: 0.5rem;
+}
+
+.stat-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(127, 90, 240, 0.1);
+}
+
+.stat-item:last-child {
+  border-bottom: none;
+}
+
+.stat-label {
+  color: var(--color-system-gray);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.stat-value {
+  color: var(--color-ghost-white);
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: 'Orbitron', monospace;
+  letter-spacing: 0.5px;
+}
+
+/* Performance Metrics */
+.performance-metrics {
+  background: linear-gradient(135deg, rgba(0, 191, 255, 0.05), rgba(220, 20, 60, 0.05));
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.metric-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(127, 90, 240, 0.1);
+}
+
+.metric-row:last-child {
+  border-bottom: none;
+}
+
+.metric-label {
+  color: var(--color-system-gray);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.metric-value {
+  color: var(--color-ghost-white);
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: 'Orbitron', monospace;
+  letter-spacing: 0.5px;
+}
+
+/* Streak Colors */
+.streak-positive {
+  color: var(--color-electric-blue);
+  text-shadow: 0 0 5px var(--color-electric-blue);
+}
+
+.streak-negative {
+  color: var(--color-crimson-red);
+  text-shadow: 0 0 5px var(--color-crimson-red);
+}
+
+/* Monster Statistics */
+.monster-stats {
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.05), rgba(127, 90, 240, 0.05));
+}
+
+.monster-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.monster-card {
+  background-color: rgba(16, 17, 40, 0.8);
+  border: 1px solid var(--color-system-gray);
+  padding: 1.5rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.monster-card:hover {
+  border-color: var(--color-mana-purple);
+  background-color: rgba(127, 90, 240, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(127, 90, 240, 0.3);
+}
+
+.monster-name {
+  color: var(--color-monarch-gold);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 5px var(--color-monarch-gold);
+  border-bottom: 2px solid rgba(255, 215, 0, 0.3);
+  padding-bottom: 0.5rem;
+}
+
+.monster-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.monster-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.25rem 0;
+}
+
+.monster-stat .stat-label {
+  font-size: 0.8rem;
+}
+
+.monster-stat .stat-value {
+  font-size: 0.9rem;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 3rem 2rem;
+  color: var(--color-system-gray);
+}
+
+.empty-state p {
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  line-height: 1.6;
+}
+
+/* Level Progress Bar */
+.level-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: var(--color-abyss);
+  border: 1px solid var(--color-mana-purple);
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-mana-purple), var(--color-monarch-gold));
+  transition: width 1s ease-in-out;
+  box-shadow: 0 0 10px var(--color-mana-purple);
+}
+
+.progress-text {
+  color: var(--color-system-gray);
+  font-size: 0.75rem;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .status-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+  
+  .metrics-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+  
+  .monster-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .hunter-analytics {
+    gap: 1.5rem;
+  }
+  
+  .status-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .metrics-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .monster-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stat-item,
+  .metric-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+  
+  .monster-stat {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+}

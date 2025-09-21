@@ -1,0 +1,222 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - heading "MONARCH'S GRIMOIRE" [level=1] [ref=e6]
+        - list [ref=e7]:
+          - listitem [ref=e8]:
+            - link "OVERVIEW" [ref=e9]:
+              - /url: "#"
+          - listitem [ref=e10]:
+            - link "ARCHIVE" [ref=e11]:
+              - /url: "#"
+    - main [ref=e12]:
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - generic [ref=e15]:
+            - heading "MONARCH'S ARCHIVE" [level=1] [ref=e16]
+            - paragraph [ref=e17]: "[HISTORICAL RAID RECORDS AND CONQUEST DOCUMENTATION]"
+          - button "+ LOG NEW RAID" [ref=e18] [cursor=pointer]
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - heading "[ARCHIVE CONTROLS]" [level=3] [ref=e21]
+            - separator [ref=e22]
+          - generic [ref=e24]:
+            - generic [ref=e25]:
+              - generic [ref=e26]: "FILTER BY:"
+              - generic [ref=e27]:
+                - button "ALL RAIDS" [ref=e28] [cursor=pointer]
+                - button "VICTORIES" [ref=e29] [cursor=pointer]
+                - button "DEFEATS" [ref=e30] [cursor=pointer]
+                - button "RECENT" [ref=e31] [cursor=pointer]
+            - generic [ref=e32]:
+              - generic [ref=e33]: "SORT BY:"
+              - generic [ref=e34]:
+                - button "DATE ↓" [ref=e35] [cursor=pointer]
+                - button "P/L" [ref=e36] [cursor=pointer]
+                - button "PAIR" [ref=e37] [cursor=pointer]
+        - generic [ref=e39]:
+          - heading "NO RAID RECORDS FOUND" [level=3] [ref=e40]
+          - paragraph [ref=e41]: Begin your journey by logging your first conquest.
+          - button "START YOUR FIRST RAID" [ref=e42] [cursor=pointer]
+  - generic [ref=e44]:
+    - generic [ref=e45]:
+      - heading "[NEW QUEST LOG]" [level=2] [ref=e46]
+      - button "Close modal" [ref=e47] [cursor=pointer]: ×
+    - separator [ref=e48]
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - heading "[RAID INFORMATION]" [level=3] [ref=e53]
+          - generic [ref=e54]:
+            - generic [ref=e55]:
+              - text: TARGET MONSTER
+              - generic [ref=e56]: "*"
+            - 'textbox "[TARGET: e.g., EUR/USD]" [ref=e57]'
+          - generic [ref=e58]:
+            - generic [ref=e59]:
+              - generic [ref=e60]:
+                - text: ENTRY PRICE
+                - generic [ref=e61]: "*"
+              - spinbutton [ref=e62]
+            - generic [ref=e63]:
+              - generic [ref=e64]: STRIKE TYPE
+              - combobox [ref=e65]:
+                - option "HUNTER STRIKE (Buy)" [selected]
+                - option "SHADOW STRIKE (Sell)"
+          - generic [ref=e66]:
+            - generic [ref=e67]:
+              - generic [ref=e68]: STOP LOSS (Escape Route)
+              - spinbutton [ref=e69]
+            - generic [ref=e70]:
+              - generic [ref=e71]: TAKE PROFIT (Loot Goal)
+              - spinbutton [ref=e72]
+          - generic [ref=e73]:
+            - generic [ref=e74]:
+              - text: LOT SIZE (Attack Power)
+              - generic [ref=e75]: "*"
+            - spinbutton [ref=e76]
+          - generic [ref=e77]:
+            - generic [ref=e78]:
+              - generic [ref=e79]:
+                - text: ENTRY DATE
+                - generic [ref=e80]: "*"
+              - textbox [ref=e81]: 2025-09-21
+            - generic [ref=e82]:
+              - generic [ref=e83]:
+                - text: ENTRY TIME
+                - generic [ref=e84]: "*"
+              - textbox [ref=e85]: 09:25
+          - generic [ref=e86]:
+            - generic [ref=e87]: RAID STATUS
+            - generic [ref=e88]:
+              - generic [ref=e89] [cursor=pointer]: ACTIVE DUNGEON
+              - generic [ref=e91] [cursor=pointer]: CLEARED DUNGEON
+          - generic [ref=e93]:
+            - heading "[RAID COMPLETION DATA]" [level=4] [ref=e94]
+            - generic [ref=e95]:
+              - generic [ref=e96]:
+                - text: EXIT PRICE
+                - generic [ref=e97]: "*"
+              - spinbutton [ref=e98]
+            - generic [ref=e99]:
+              - generic [ref=e100]:
+                - generic [ref=e101]:
+                  - text: EXIT DATE
+                  - generic [ref=e102]: "*"
+                - textbox [ref=e103]
+              - generic [ref=e104]:
+                - generic [ref=e105]:
+                  - text: EXIT TIME
+                  - generic [ref=e106]: "*"
+                - textbox [ref=e107]
+            - generic [ref=e108]:
+              - generic [ref=e109]: CALCULATED P/L
+              - generic [ref=e110]: +$0.00
+          - generic [ref=e111]:
+            - generic [ref=e112]: HUNTER'S SKILLS USED
+            - 'textbox "[STRATEGY TAGS: e.g., Breakout, Trend Following]" [ref=e113]'
+          - generic [ref=e114]:
+            - generic [ref=e115]: RAID NOTES
+            - textbox "[DETAILED CONQUEST REPORT]" [ref=e116]
+          - generic [ref=e117]:
+            - generic [ref=e118]: PROOF OF CONQUEST
+            - generic [ref=e119] [cursor=pointer]:
+              - button "Choose File" [ref=e120]
+              - generic [ref=e121] [cursor=pointer]:
+                - generic [ref=e122] [cursor=pointer]: 📷
+                - generic [ref=e123] [cursor=pointer]: "[UPLOAD PROOF OF CONQUEST]"
+                - generic [ref=e124] [cursor=pointer]: Drag & drop or click to select screenshot
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - heading "[ARCHITECT'S CHECKLIST]" [level=3] [ref=e127]
+            - button "CUSTOMIZE" [ref=e128] [cursor=pointer]
+          - paragraph [ref=e129]: Complete all requirements before logging the raid
+          - generic [ref=e130]:
+            - generic [ref=e134] [cursor=pointer]: Market Analysis Completed
+            - generic [ref=e138] [cursor=pointer]: Risk Assessment Calculated
+            - generic [ref=e142] [cursor=pointer]: Entry Signal Confirmed
+            - generic [ref=e146] [cursor=pointer]: Stop Loss Level Set
+            - generic [ref=e150] [cursor=pointer]: Take Profit Target Set
+            - generic [ref=e154] [cursor=pointer]: Position Size Verified
+            - generic [ref=e158] [cursor=pointer]: Trading Plan Documented
+            - generic [ref=e162] [cursor=pointer]: Emotional State Assessed
+      - generic [ref=e163]:
+        - separator [ref=e164]
+        - generic [ref=e165]:
+          - button "CANCEL MISSION" [ref=e166] [cursor=pointer]
+          - button "SAVE LOG" [disabled] [ref=e167]
+  - generic [ref=e169]:
+    - generic [ref=e170]:
+      - heading "[ARCHITECT'S GRIMOIRE]" [level=2] [ref=e171]
+      - button "Close modal" [ref=e172] [cursor=pointer]: ×
+    - separator [ref=e173]
+    - generic [ref=e175]:
+      - paragraph [ref=e177]: "[CUSTOMIZE YOUR TRADE SETUP VERIFICATION PROTOCOL]"
+      - generic [ref=e178]:
+        - heading "[CURRENT CHECKLIST ITEMS]" [level=3] [ref=e179]
+        - generic [ref=e180]:
+          - generic [ref=e181]:
+            - generic [ref=e182]:
+              - button "↑" [disabled] [ref=e183]
+              - button "↓" [ref=e184] [cursor=pointer]
+            - textbox "[CHECKLIST ITEM DESCRIPTION]" [ref=e186]: Market Analysis Completed
+            - button "×" [ref=e187] [cursor=pointer]
+          - generic [ref=e188]:
+            - generic [ref=e189]:
+              - button "↑" [ref=e190] [cursor=pointer]
+              - button "↓" [ref=e191] [cursor=pointer]
+            - textbox "[CHECKLIST ITEM DESCRIPTION]" [ref=e193]: Risk Assessment Calculated
+            - button "×" [ref=e194] [cursor=pointer]
+          - generic [ref=e195]:
+            - generic [ref=e196]:
+              - button "↑" [ref=e197] [cursor=pointer]
+              - button "↓" [ref=e198] [cursor=pointer]
+            - textbox "[CHECKLIST ITEM DESCRIPTION]" [ref=e200]: Entry Signal Confirmed
+            - button "×" [ref=e201] [cursor=pointer]
+          - generic [ref=e202]:
+            - generic [ref=e203]:
+              - button "↑" [ref=e204] [cursor=pointer]
+              - button "↓" [ref=e205] [cursor=pointer]
+            - textbox "[CHECKLIST ITEM DESCRIPTION]" [ref=e207]: Stop Loss Level Set
+            - button "×" [ref=e208] [cursor=pointer]
+          - generic [ref=e209]:
+            - generic [ref=e210]:
+              - button "↑" [ref=e211] [cursor=pointer]
+              - button "↓" [ref=e212] [cursor=pointer]
+            - textbox "[CHECKLIST ITEM DESCRIPTION]" [ref=e214]: Take Profit Target Set
+            - button "×" [ref=e215] [cursor=pointer]
+          - generic [ref=e216]:
+            - generic [ref=e217]:
+              - button "↑" [ref=e218] [cursor=pointer]
+              - button "↓" [ref=e219] [cursor=pointer]
+            - textbox "[CHECKLIST ITEM DESCRIPTION]" [ref=e221]: Position Size Verified
+            - button "×" [ref=e222] [cursor=pointer]
+          - generic [ref=e223]:
+            - generic [ref=e224]:
+              - button "↑" [ref=e225] [cursor=pointer]
+              - button "↓" [ref=e226] [cursor=pointer]
+            - textbox "[CHECKLIST ITEM DESCRIPTION]" [ref=e228]: Trading Plan Documented
+            - button "×" [ref=e229] [cursor=pointer]
+          - generic [ref=e230]:
+            - generic [ref=e231]:
+              - button "↑" [ref=e232] [cursor=pointer]
+              - button "↓" [disabled] [ref=e233]
+            - textbox "[CHECKLIST ITEM DESCRIPTION]" [ref=e235]: Emotional State Assessed
+            - button "×" [ref=e236] [cursor=pointer]
+      - generic [ref=e237]:
+        - heading "[ADD NEW VERIFICATION STEP]" [level=3] [ref=e238]
+        - generic [ref=e239]:
+          - 'textbox "[NEW CHECKLIST ITEM: e.g., News Events Checked]" [active] [ref=e241]': Custom Risk Check
+          - button "ADD STEP" [ref=e242] [cursor=pointer]
+      - generic [ref=e243]:
+        - separator [ref=e244]
+        - generic [ref=e245]:
+          - button "RESET TO DEFAULTS" [ref=e246] [cursor=pointer]
+          - generic [ref=e247]:
+            - button "CANCEL" [ref=e248] [cursor=pointer]
+            - button "SAVE PROTOCOL" [ref=e249] [cursor=pointer]
+```

@@ -1,0 +1,94 @@
+/* SystemButton Component Styles */
+.system-button {
+  /* Inherits base styles from index.css */
+  position: relative;
+  overflow: hidden;
+}
+
+/* Button Variants */
+.system-button--primary {
+  /* Uses default purple glow from index.css */
+}
+
+.system-button--secondary {
+  border-color: var(--color-system-gray);
+  color: var(--color-system-gray);
+  box-shadow: 
+    0 0 5px var(--color-system-gray),
+    0 0 10px var(--color-system-gray);
+}
+
+.system-button--secondary:hover {
+  border-color: var(--color-ghost-white);
+  color: var(--color-ghost-white);
+  background-color: rgba(248, 248, 255, 0.1);
+  box-shadow: 
+    0 0 8px var(--color-ghost-white),
+    0 0 15px var(--color-ghost-white);
+}
+
+.system-button--danger {
+  border-color: var(--color-crimson-red);
+  color: var(--color-crimson-red);
+  box-shadow: 
+    0 0 5px var(--color-crimson-red),
+    0 0 10px var(--color-crimson-red);
+}
+
+.system-button--danger:hover {
+  background-color: rgba(220, 20, 60, 0.2);
+  color: var(--color-ghost-white);
+  box-shadow: 
+    0 0 8px var(--color-crimson-red),
+    0 0 15px var(--color-crimson-red);
+}
+
+.system-button--success {
+  border-color: var(--color-electric-blue);
+  color: var(--color-electric-blue);
+  box-shadow: 
+    0 0 5px var(--color-electric-blue),
+    0 0 10px var(--color-electric-blue);
+}
+
+.system-button--success:hover {
+  background-color: rgba(0, 191, 255, 0.2);
+  color: var(--color-ghost-white);
+  box-shadow: 
+    0 0 8px var(--color-electric-blue),
+    0 0 15px var(--color-electric-blue);
+}
+
+/* Button Sizes */
+.system-button--small {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+.system-button--medium {
+  /* Uses default padding from index.css */
+}
+
+.system-button--large {
+  padding: 1rem 2rem;
+  font-size: 1.125rem;
+}
+
+/* Loading State */
+.system-button-loading {
+  display: inline-block;
+}
+
+.loading-dots {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+/* Disabled State */
+.system-button--disabled {
+  /* Uses disabled styles from index.css */
+}

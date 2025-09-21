@@ -1,0 +1,193 @@
+/* ========================================
+   MONARCH'S GRIMOIRE - APP LAYOUT
+   ======================================== */
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-abyss);
+}
+
+/* Navigation */
+.navigation {
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid rgba(127, 90, 240, 0.3);
+  background-color: var(--color-slate);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-title {
+  font-size: 1.8rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-monarch-gold);
+  text-shadow: 
+    0 0 6px var(--color-monarch-gold), 
+    0 0 12px var(--color-monarch-gold);
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-link {
+  color: var(--color-ghost-white);
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+  border-color: var(--color-mana-purple);
+  box-shadow: 0 0 5px var(--color-mana-purple);
+  color: var(--color-mana-purple);
+}
+
+.nav-link.active {
+  border-color: var(--color-mana-purple);
+  box-shadow: 
+    0 0 5px var(--color-mana-purple),
+    0 0 10px var(--color-mana-purple);
+  color: var(--color-mana-purple);
+  background-color: rgba(127, 90, 240, 0.1);
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Dashboard Layout */
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 2rem;
+  height: calc(100vh - 200px);
+}
+
+.chart-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.stats-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Journal Layout */
+.journal-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.journal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.trade-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .dashboard-layout {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  
+  .stats-section {
+    order: -1;
+  }
+  
+  .trade-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .nav-links {
+    gap: 1rem;
+  }
+  
+  .main-content {
+    padding: 1rem;
+  }
+  
+  .trade-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .journal-header {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: stretch;
+  }
+}
+
+/* Loading and Empty States */
+.loading-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  color: var(--color-mana-purple);
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  color: var(--color-system-gray);
+  text-align: center;
+  gap: 1rem;
+}
+
+.empty-state h3 {
+  color: var(--color-mana-purple);
+  font-size: 1.5rem;
+}
+
+.empty-state p {
+  font-size: 1rem;
+  max-width: 400px;
+}

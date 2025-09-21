@@ -1,0 +1,190 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - heading "MONARCH'S GRIMOIRE" [level=1] [ref=e6]
+        - paragraph [ref=e7]: "[INITIALIZING HUNTER INTERFACE]"
+      - generic [ref=e19]:
+        - paragraph [ref=e20]: CONNECTING TO SYSTEM...
+        - paragraph [ref=e21]: LOADING HUNTER DATA...
+        - paragraph [ref=e22]: INTERFACE READY
+    - generic [ref=e23]:
+      - navigation [ref=e24]:
+        - generic [ref=e25]:
+          - heading "MONARCH'S GRIMOIRE" [level=1] [ref=e26]
+          - list [ref=e27]:
+            - listitem [ref=e28]:
+              - link "OVERVIEW" [ref=e29] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e30]:
+              - link "ARCHIVE" [ref=e31] [cursor=pointer]:
+                - /url: "#"
+      - main [ref=e32]:
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - heading "HUNTER'S OVERVIEW" [level=1] [ref=e35]
+            - paragraph [ref=e36]: "[MONITORING POWER FLUCTUATIONS AND DUNGEON PERFORMANCE]"
+          - generic [ref=e37]:
+            - generic [ref=e39]:
+              - generic [ref=e40]:
+                - heading "[POWER LEVEL FLUCTUATION]" [level=3] [ref=e41]
+                - separator [ref=e42]
+              - img [ref=e45]
+            - generic [ref=e47]:
+              - generic [ref=e48]:
+                - generic [ref=e49]:
+                  - heading "[SYSTEM STATUS]" [level=3] [ref=e50]
+                  - separator [ref=e51]
+                - generic [ref=e53]:
+                  - generic [ref=e54]:
+                    - generic [ref=e55]: CURRENT POWER
+                    - generic [ref=e57]: $10,000.00
+                  - generic [ref=e58]:
+                    - generic [ref=e59]: TOTAL EXP GAINED
+                    - generic [ref=e61]: +$0.00
+                  - generic [ref=e62]:
+                    - generic [ref=e63]: DUNGEON CLEAR RATE
+                    - generic [ref=e64]: 0.0%
+                  - generic [ref=e65]:
+                    - generic [ref=e66]: RAIDS LOGGED
+                    - generic [ref=e67]: "0"
+              - generic [ref=e68]:
+                - generic [ref=e69]:
+                  - heading "[POWER METRICS]" [level=3] [ref=e70]
+                  - separator [ref=e71]
+                - generic [ref=e73]:
+                  - generic [ref=e74]:
+                    - generic [ref=e75]: "POWER GAIN:"
+                    - generic [ref=e76]: 0.00%
+                  - generic [ref=e77]:
+                    - generic [ref=e78]: "AVG RAID VALUE:"
+                    - generic [ref=e79]: $0.00
+                  - generic [ref=e80]:
+                    - generic [ref=e81]: "POWER FACTOR:"
+                    - generic [ref=e82]: 1.00x
+          - generic [ref=e83]:
+            - generic [ref=e84]:
+              - generic [ref=e85]:
+                - heading "[HUNTER STATUS WINDOW]" [level=3] [ref=e86]
+                - separator [ref=e87]
+              - generic [ref=e89]:
+                - generic [ref=e90]:
+                  - heading "[HUNTER PROFILE]" [level=4] [ref=e91]
+                  - generic [ref=e92]:
+                    - generic [ref=e93]: "Hunter Name:"
+                    - generic [ref=e94]: Unknown Hunter
+                  - generic [ref=e95]:
+                    - generic [ref=e96]: "Level:"
+                    - generic [ref=e97]: "1"
+                  - generic [ref=e98]:
+                    - generic [ref=e99]: "Experience Points:"
+                    - generic [ref=e101]: $0.00
+                - generic [ref=e102]:
+                  - heading "[POWER STATISTICS]" [level=4] [ref=e103]
+                  - generic [ref=e104]:
+                    - generic [ref=e105]: "Current Mana:"
+                    - generic [ref=e107]: $10,000.00
+                  - generic [ref=e108]:
+                    - generic [ref=e109]: "Total Power Gained:"
+                    - generic [ref=e111]: +$0.00
+                  - generic [ref=e112]:
+                    - generic [ref=e113]: "Power Growth:"
+                    - generic [ref=e114]: 0.0%
+                - generic [ref=e115]:
+                  - heading "[BATTLE STATISTICS]" [level=4] [ref=e116]
+                  - generic [ref=e117]:
+                    - generic [ref=e118]: "Raids Completed:"
+                    - generic [ref=e119]: "0"
+                  - generic [ref=e121]: "Active Dungeons:"
+                  - generic [ref=e122]:
+                    - generic [ref=e123]: "Victory Rate:"
+                    - generic [ref=e124]: 0.0%
+            - generic [ref=e125]:
+              - generic [ref=e126]:
+                - heading "[PERFORMANCE METRICS]" [level=3] [ref=e127]
+                - separator [ref=e128]
+              - generic [ref=e130]:
+                - generic [ref=e131]:
+                  - heading "[COMBAT EFFICIENCY]" [level=4] [ref=e132]
+                  - generic [ref=e133]:
+                    - generic [ref=e134]: "Average Victory Loot:"
+                    - generic [ref=e135]: $0.00
+                  - generic [ref=e136]:
+                    - generic [ref=e137]: "Average Defeat Cost:"
+                    - generic [ref=e138]: $0.00
+                  - generic [ref=e139]:
+                    - generic [ref=e140]: "Risk/Reward Ratio:"
+                    - generic [ref=e141]: 0.00:1
+                  - generic [ref=e142]:
+                    - generic [ref=e143]: "Profit Factor:"
+                    - generic [ref=e144]: "0.00"
+                - generic [ref=e145]:
+                  - heading "[STREAK ANALYSIS]" [level=4] [ref=e146]
+                  - generic [ref=e147]:
+                    - generic [ref=e148]: "Current Streak:"
+                    - generic [ref=e149]: No Active Streak
+                  - generic [ref=e150]:
+                    - generic [ref=e151]: "Longest Win Streak:"
+                    - generic [ref=e152]: "0"
+                  - generic [ref=e153]:
+                    - generic [ref=e154]: "Longest Loss Streak:"
+                    - generic [ref=e155]: "0"
+                - generic [ref=e156]:
+                  - heading "[EXTREME VALUES]" [level=4] [ref=e157]
+                  - generic [ref=e158]:
+                    - generic [ref=e159]: "Largest Victory:"
+                    - generic [ref=e160]: $0.00
+                  - generic [ref=e161]:
+                    - generic [ref=e162]: "Largest Defeat:"
+                    - generic [ref=e163]: $0.00
+                  - generic [ref=e164]:
+                    - generic [ref=e165]: "Max Injury (Drawdown):"
+                    - generic [ref=e166]: 0.0%
+            - generic [ref=e167]:
+              - generic [ref=e168]:
+                - heading "[MONSTER KILL STATISTICS]" [level=3] [ref=e169]
+                - separator [ref=e170]
+              - paragraph [ref=e173]: No monster encounters recorded yet. Begin your first raid to see statistics.
+  - generic [ref=e175]:
+    - generic [ref=e176]:
+      - heading "[HUNTER RANK INITIATION]" [level=2] [ref=e177]
+      - button "Close modal" [ref=e178] [cursor=pointer]: ×
+    - separator [ref=e179]
+    - generic [ref=e181]:
+      - generic [ref=e182]:
+        - heading "[SYSTEM ACTIVATION PROTOCOL]" [level=2] [ref=e183]
+        - paragraph [ref=e184]: Initialize your Hunter Interface and set your starting mana reserves. This will establish your baseline power level for tracking growth.
+      - generic [ref=e185]:
+        - generic [ref=e186]:
+          - generic [ref=e187]:
+            - text: HUNTER DESIGNATION
+            - generic [ref=e188]: "*"
+          - textbox "[ENTER YOUR HUNTER NAME]" [ref=e189]
+        - generic [ref=e190]:
+          - generic [ref=e191]:
+            - text: INITIAL MANA RESERVES
+            - generic [ref=e192]: "*"
+          - spinbutton [ref=e193]
+        - generic [ref=e194]:
+          - generic [ref=e195]: CURRENCY TYPE
+          - combobox [ref=e196]:
+            - option "USD - United States Dollar" [selected]
+            - option "EUR - Euro"
+            - option "GBP - British Pound"
+            - option "JPY - Japanese Yen"
+            - option "CHF - Swiss Franc"
+            - option "CAD - Canadian Dollar"
+            - option "AUD - Australian Dollar"
+        - generic [ref=e197]:
+          - generic [ref=e198]:
+            - text: RISK TOLERANCE PER RAID
+            - generic [ref=e199]: "*"
+          - spinbutton [ref=e200]: "2"
+        - paragraph [ref=e202]: "Risk percentage determines how much of your mana you're willing to lose per raid. Recommended: 1-3% for conservative hunters, 3-5% for aggressive hunters."
+        - generic [ref=e203]:
+          - separator [ref=e204]
+          - button "INITIATE HUNTER PROTOCOL" [ref=e205] [cursor=pointer]
+```

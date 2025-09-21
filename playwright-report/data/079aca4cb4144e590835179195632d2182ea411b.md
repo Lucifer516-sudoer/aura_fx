@@ -1,0 +1,44 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - heading "MONARCH'S GRIMOIRE" [level=1] [ref=e6]
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "OVERVIEW" [ref=e9]:
+            - /url: "#"
+        - listitem [ref=e10]:
+          - link "ARCHIVE" [ref=e11]:
+            - /url: "#"
+  - main [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - heading "MONARCH'S ARCHIVE" [level=1] [ref=e16]
+          - paragraph [ref=e17]: "[HISTORICAL RAID RECORDS AND CONQUEST DOCUMENTATION]"
+        - button "+ LOG NEW RAID" [ref=e18] [cursor=pointer]
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - heading "[ARCHIVE CONTROLS]" [level=3] [ref=e21]
+          - separator [ref=e22]
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: "FILTER BY:"
+            - generic [ref=e27]:
+              - button "ALL RAIDS" [ref=e28] [cursor=pointer]
+              - button "VICTORIES" [ref=e29] [cursor=pointer]
+              - button "DEFEATS" [ref=e30] [cursor=pointer]
+              - button "RECENT" [ref=e31] [cursor=pointer]
+          - generic [ref=e32]:
+            - generic [ref=e33]: "SORT BY:"
+            - generic [ref=e34]:
+              - button "DATE ↓" [ref=e35] [cursor=pointer]
+              - button "P/L" [ref=e36] [cursor=pointer]
+              - button "PAIR" [ref=e37] [cursor=pointer]
+      - generic [ref=e39]:
+        - heading "NO RAID RECORDS FOUND" [level=3] [ref=e40]
+        - paragraph [ref=e41]: Begin your journey by logging your first conquest.
+        - button "START YOUR FIRST RAID" [ref=e42] [cursor=pointer]
+```

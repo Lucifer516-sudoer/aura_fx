@@ -1,0 +1,157 @@
+/* Journal Screen Styles */
+.journal {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  height: 100%;
+}
+
+.journal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem;
+}
+
+.journal-title-section {
+  flex: 1;
+}
+
+.journal-subtitle {
+  color: var(--color-system-gray);
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  margin-top: 0.5rem;
+}
+
+/* Controls Panel */
+.controls-panel {
+  margin-bottom: 1rem;
+}
+
+.journal-controls {
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+}
+
+.filter-section,
+.sort-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.control-label {
+  color: var(--color-system-gray);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.filter-buttons,
+.sort-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* Journal Content */
+.journal-content {
+  flex: 1;
+  min-height: 400px;
+}
+
+.trade-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+/* Empty State */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 400px;
+  text-align: center;
+  gap: 1.5rem;
+  color: var(--color-system-gray);
+}
+
+.empty-state h3 {
+  color: var(--color-mana-purple);
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.empty-state p {
+  font-size: 1rem;
+  max-width: 400px;
+  line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .journal-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem;
+  }
+  
+  .journal-controls {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .trade-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .journal {
+    gap: 1rem;
+  }
+  
+  .journal-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .journal-subtitle {
+    font-size: 0.8rem;
+  }
+  
+  .filter-buttons,
+  .sort-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .trade-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .empty-state {
+    height: 300px;
+  }
+  
+  .empty-state h3 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .journal-controls {
+    gap: 1rem;
+  }
+  
+  .filter-buttons,
+  .sort-buttons {
+    gap: 0.25rem;
+  }
+}

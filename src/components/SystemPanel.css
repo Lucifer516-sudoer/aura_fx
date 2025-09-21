@@ -1,0 +1,51 @@
+/* SystemPanel Component Styles */
+.system-panel {
+  /* Inherits base styles from index.css */
+}
+
+.system-panel-header {
+  margin-bottom: 1.5rem;
+}
+
+.system-panel-title {
+  color: var(--color-mana-purple);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 0.8rem;
+  text-shadow: 0 0 3px var(--color-mana-purple);
+}
+
+.system-panel-content {
+  /* Content container - allows for flexible layouts */
+}
+
+/* Panel Variants */
+.system-panel.compact {
+  padding: 1rem;
+}
+
+.system-panel.expanded {
+  padding: 2rem;
+}
+
+.system-panel.no-glow {
+  border: 1px solid var(--color-system-gray);
+  box-shadow: none;
+}
+
+.system-panel.danger {
+  border-color: var(--color-crimson-red);
+  box-shadow: 
+    0 0 5px var(--color-crimson-red),
+    0 0 10px var(--color-crimson-red),
+    inset 0 0 3px rgba(220, 20, 60, 0.3);
+}
+
+.system-panel.success {
+  border-color: var(--color-electric-blue);
+  box-shadow: 
+    0 0 5px var(--color-electric-blue),
+    0 0 10px var(--color-electric-blue),
+    inset 0 0 3px rgba(0, 191, 255, 0.3);
+}

@@ -1,0 +1,111 @@
+/* SystemInput Component Styles */
+.system-input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.system-input-label {
+  color: var(--color-system-gray);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.required-indicator {
+  color: var(--color-crimson-red);
+  margin-left: 0.25rem;
+}
+
+.system-input {
+  /* Inherits base styles from index.css */
+}
+
+.system-input--error {
+  border-bottom-color: var(--color-crimson-red);
+  box-shadow: 0 2px 0 var(--color-crimson-red);
+}
+
+.system-input--error:focus {
+  border-bottom-color: var(--color-crimson-red);
+  box-shadow: 0 2px 0 var(--color-crimson-red);
+}
+
+.system-input-error {
+  color: var(--color-crimson-red);
+  font-size: 0.75rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Special input types */
+.system-input[type=\"number\"] {
+  font-variant-numeric: tabular-nums;
+}
+
+.system-input[type=\"date\"] {
+  color-scheme: dark;
+}
+
+/* Select styling */
+.system-select {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--color-system-gray);
+  border-radius: 0;
+  color: var(--color-ghost-white);
+  font-family: 'Orbitron', monospace;
+  font-size: 1rem;
+  outline: none;
+  padding: 0.8rem 0;
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+  appearance: none;
+  background-image: 
+    linear-gradient(45deg, transparent 50%, var(--color-mana-purple) 50%),
+    linear-gradient(135deg, var(--color-mana-purple) 50%, transparent 50%);
+  background-position: 
+    calc(100% - 20px) calc(1em + 2px),
+    calc(100% - 15px) calc(1em + 2px);
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+}
+
+.system-select:focus {
+  border-bottom-color: var(--color-mana-purple);
+  box-shadow: 0 2px 0 var(--color-mana-purple);
+}
+
+.system-select option {
+  background-color: var(--color-slate);
+  color: var(--color-ghost-white);
+}
+
+/* Textarea styling */
+.system-textarea {
+  background: var(--color-slate);
+  border: 1px solid var(--color-system-gray);
+  border-radius: 0;
+  color: var(--color-ghost-white);
+  font-family: 'Orbitron', monospace;
+  font-size: 1rem;
+  outline: none;
+  padding: 1rem;
+  resize: vertical;
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+  min-height: 120px;
+}
+
+.system-textarea:focus {
+  border-color: var(--color-mana-purple);
+  box-shadow: 0 0 5px var(--color-mana-purple);
+}
+
+.system-textarea::placeholder {
+  color: var(--color-system-gray);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}

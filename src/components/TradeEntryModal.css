@@ -1,0 +1,396 @@
+/* TradeEntryModal Component Styles */
+.trade-entry-modal {
+  min-height: 70vh;
+}
+
+.trade-entry-form {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.form-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  flex: 1;
+}
+
+/* Section Titles */
+.section-title {
+  color: var(--color-mana-purple);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 5px var(--color-mana-purple);
+}
+
+/* Trade Details Section */
+.trade-details-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.subsection-title {
+  color: var(--color-electric-blue);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 3px var(--color-electric-blue);
+}
+
+/* Trade Status Section */
+.trade-status-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.status-toggle {
+  display: flex;
+  gap: 2rem;
+}
+
+.toggle-option {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--color-system-gray);
+  transition: color 0.3s ease-in-out;
+}
+
+.toggle-option input[type="radio"] {
+  display: none;
+}
+
+.radio-custom {
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--color-system-gray);
+  position: relative;
+  transition: all 0.3s ease-in-out;
+}
+
+.radio-custom::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-mana-purple);
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.toggle-option input[type="radio"]:checked + .radio-custom {
+  border-color: var(--color-mana-purple);
+  box-shadow: 0 0 5px var(--color-mana-purple);
+}
+
+.toggle-option input[type="radio"]:checked + .radio-custom::after {
+  opacity: 1;
+}
+
+.toggle-option input[type="radio"]:checked ~ span {
+  color: var(--color-mana-purple);
+}
+
+/* Exit Section */
+.exit-section {
+  padding: 1.5rem;
+  background-color: rgba(0, 191, 255, 0.05);
+  border: 1px solid rgba(0, 191, 255, 0.3);
+  margin-top: 1rem;
+}
+
+/* P&L Display */
+.pnl-display {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.pnl-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: 'Orbitron', monospace;
+  letter-spacing: 1px;
+  text-shadow: 0 0 8px currentColor;
+}
+
+.pnl-value.positive {
+  color: var(--color-electric-blue);
+}
+
+.pnl-value.negative {
+  color: var(--color-crimson-red);
+}
+
+/* Screenshot Section */
+.screenshot-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.screenshot-dropzone {
+  border: 2px dashed var(--color-system-gray);
+  border-radius: 0;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  background-color: var(--color-abyss);
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.screenshot-dropzone:hover,
+.screenshot-dropzone.active {
+  border-color: var(--color-mana-purple);
+  background-color: rgba(127, 90, 240, 0.1);
+  box-shadow: 0 0 10px var(--color-mana-purple);
+}
+
+.dropzone-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  color: var(--color-system-gray);
+}
+
+.dropzone-icon {
+  font-size: 3rem;
+  opacity: 0.7;
+}
+
+.dropzone-text {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--color-mana-purple);
+}
+
+.dropzone-hint {
+  font-size: 0.875rem;
+  opacity: 0.8;
+}
+
+.screenshot-preview {
+  position: relative;
+  border: 1px solid var(--color-mana-purple);
+  box-shadow: 0 0 10px var(--color-mana-purple);
+}
+
+.screenshot-preview img {
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+  object-fit: contain;
+  background-color: var(--color-abyss);
+}
+
+.remove-screenshot {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(220, 20, 60, 0.9);
+  border: 1px solid var(--color-crimson-red);
+  color: var(--color-ghost-white);
+  cursor: pointer;
+  font-size: 1.5rem;
+  font-weight: bold;
+  height: 30px;
+  width: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.remove-screenshot:hover {
+  background: var(--color-crimson-red);
+  box-shadow: 0 0 10px var(--color-crimson-red);
+}
+
+/* Checklist Section */
+.checklist-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.checklist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.checklist-subtitle {
+  color: var(--color-system-gray);
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.checklist-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.checklist-item {
+  padding: 0.8rem;
+  border: 1px solid var(--color-system-gray);
+  background-color: rgba(16, 17, 40, 0.5);
+  transition: all 0.3s ease-in-out;
+}
+
+.checklist-item:hover {
+  border-color: var(--color-mana-purple);
+  background-color: rgba(127, 90, 240, 0.1);
+}
+
+.checklist-label {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.checklist-checkbox {
+  display: none;
+}
+
+.checkmark {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--color-system-gray);
+  position: relative;
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.checklist-checkbox:checked + .checkmark {
+  border-color: var(--color-mana-purple);
+  background-color: var(--color-mana-purple);
+  box-shadow: 0 0 5px var(--color-mana-purple);
+}
+
+.checklist-checkbox:checked + .checkmark::after {
+  content: '✓';
+  color: var(--color-ghost-white);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.checklist-text {
+  flex: 1;
+  transition: color 0.3s ease-in-out;
+}
+
+.checklist-checkbox:checked + .checkmark + .checklist-text {
+  color: var(--color-mana-purple);
+}
+
+/* Submit Section */
+.submit-section {
+  margin-top: 2rem;
+  padding-top: 1rem;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.quest-ready {
+  animation: questReady 2s ease-in-out infinite;
+}
+
+@keyframes questReady {
+  0%, 100% {
+    box-shadow: 
+      0 0 10px var(--color-mana-purple),
+      0 0 20px var(--color-mana-purple);
+  }
+  50% {
+    box-shadow: 
+      0 0 15px var(--color-mana-purple),
+      0 0 30px var(--color-mana-purple),
+      0 0 40px var(--color-mana-purple);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .form-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .checklist-items {
+    max-height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .trade-entry-modal {
+    min-height: 80vh;
+  }
+  
+  .form-layout {
+    gap: 1.5rem;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .form-actions button {
+    width: 100%;
+  }
+  
+  .screenshot-dropzone {
+    padding: 1.5rem;
+    min-height: 150px;
+  }
+  
+  .dropzone-icon {
+    font-size: 2rem;
+  }
+}

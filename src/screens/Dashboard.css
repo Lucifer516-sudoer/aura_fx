@@ -1,0 +1,97 @@
+/* Dashboard Screen Styles */
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 2rem;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.dashboard-subtitle {
+  color: var(--color-system-gray);
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.hunter-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.action-button {
+  min-width: 140px;
+  height: 35px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.profile-button {
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.2), rgba(255, 165, 0, 0.2));
+  border-color: rgba(255, 215, 0, 0.5);
+  color: #ffd700;
+}
+
+.profile-button:hover {
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.3), rgba(255, 165, 0, 0.3));
+  border-color: #ffd700;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.chart-panel {
+  height: 500px; /* Fixed height for chart panel */
+  min-height: 500px;
+  max-height: 500px; /* Prevent growth */
+  overflow: hidden;
+}
+
+.chart-panel .system-panel-content {
+  height: calc(100% - 60px);
+  overflow: hidden; /* Prevent content overflow */
+}
+
+/* Ensure proper layout inheritance from App.css */
+.dashboard .dashboard-layout {
+  /* Layout handled by dashboard-layout class in App.css */
+}
+
+@media (max-width: 1024px) {
+  .dashboard-header h1 {
+    font-size: 2rem;
+  }
+  
+  .dashboard-subtitle {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard {
+    gap: 1rem;
+  }
+  
+  .dashboard-header h1 {
+    font-size: 1.5rem;
+  }
+  
+  .chart-panel {
+    min-height: 300px;
+  }
+  
+  .hunter-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .action-button {
+    min-width: 200px;
+  }
+}

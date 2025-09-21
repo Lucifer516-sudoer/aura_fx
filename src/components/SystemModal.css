@@ -1,0 +1,156 @@
+/* SystemModal Component Styles */
+
+/* Modal materialization animation */
+@keyframes modalMaterialize {
+  0% {
+    transform: scaleY(0) scaleX(0.01);
+    opacity: 0;
+  }
+  25% {
+    transform: scaleY(0) scaleX(1);
+    opacity: 0.3;
+  }
+  50% {
+    transform: scaleY(1) scaleX(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scaleY(1) scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes modalDematerialize {
+  0% {
+    transform: scaleY(1) scaleX(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scaleY(1) scaleX(1);
+    opacity: 0.7;
+  }
+  75% {
+    transform: scaleY(0) scaleX(1);
+    opacity: 0.3;
+  }
+  100% {
+    transform: scaleY(0) scaleX(0.01);
+    opacity: 0;
+  }
+}
+
+.system-modal {
+  background-color: var(--color-slate);
+  border: 1px solid var(--color-mana-purple);
+  box-shadow: 
+    0 0 20px var(--color-mana-purple),
+    0 0 40px var(--color-mana-purple),
+    inset 0 0 10px rgba(127, 90, 240, 0.3);
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  transform-origin: center;
+  animation: modalMaterialize 0.4s ease-out;
+}
+
+/* Modal Sizes */
+.system-modal--small {
+  width: 400px;
+  max-width: 90vw;
+}
+
+.system-modal--medium {
+  width: 600px;
+  max-width: 90vw;
+}
+
+.system-modal--large {
+  width: 800px;
+  max-width: 95vw;
+}
+
+.system-modal--fullscreen {
+  width: 95vw;
+  height: 95vh;
+  max-height: 95vh;
+}
+
+/* Modal Header */
+.system-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem 1rem;
+}
+
+.system-modal-title {
+  color: var(--color-mana-purple);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-shadow: 0 0 5px var(--color-mana-purple);
+  margin: 0;
+}
+
+.system-modal-close {
+  background: transparent;
+  border: 1px solid var(--color-system-gray);
+  color: var(--color-system-gray);
+  cursor: pointer;
+  font-size: 1.5rem;
+  font-weight: bold;
+  height: 40px;
+  line-height: 1;
+  padding: 0;
+  transition: all 0.3s ease-in-out;
+  width: 40px;
+}
+
+.system-modal-close:hover {
+  border-color: var(--color-crimson-red);
+  color: var(--color-crimson-red);
+  box-shadow: 0 0 5px var(--color-crimson-red);
+}
+
+/* Modal Content */
+.system-modal-content {
+  padding: 1rem 2rem 2rem;
+}
+
+/* Custom scrollbar for modal */
+.system-modal::-webkit-scrollbar {
+  width: 6px;
+}
+
+.system-modal::-webkit-scrollbar-track {
+  background: var(--color-slate);
+}
+
+.system-modal::-webkit-scrollbar-thumb {
+  background: var(--color-mana-purple);
+  border-radius: 0;
+}
+
+.system-modal::-webkit-scrollbar-thumb:hover {
+  background: rgba(127, 90, 240, 0.8);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .system-modal {
+    width: 95vw !important;
+    max-height: 95vh;
+  }
+  
+  .system-modal-header {
+    padding: 1rem 1.5rem 0.5rem;
+  }
+  
+  .system-modal-title {
+    font-size: 1.2rem;
+  }
+  
+  .system-modal-content {
+    padding: 0.5rem 1.5rem 1.5rem;
+  }
+}

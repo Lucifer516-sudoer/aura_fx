@@ -1,0 +1,334 @@
+/**
+ * PsychologyJournal CSS - Hunter's Mindset Tracker Styling
+ */
+.psychology-journal .modal-content {
+  max-width: 900px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+}
+
+.journal-content {
+  padding: 25px;
+}
+
+.journal-header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid rgba(79, 172, 254, 0.3);
+}
+
+.journal-subtitle {
+  color: #4facfe;
+  font-size: 20px;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px rgba(79, 172, 254, 0.5);
+}
+
+.journal-description {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.journal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.form-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.form-section {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(79, 172, 254, 0.3);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.section-title {
+  color: #4facfe;
+  font-size: 16px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(79, 172, 254, 0.5);
+  text-transform: uppercase;
+}
+
+/* Mood Section */
+.mood-section {
+  background: linear-gradient(135deg, rgba(79, 172, 254, 0.1), rgba(0, 210, 211, 0.1));
+}
+
+.mood-tracker {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.mood-item {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.mood-label {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.slider-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mood-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  outline: none;
+  cursor: pointer;
+}
+
+.mood-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--slider-color, #4facfe);
+  cursor: pointer;
+  box-shadow: 0 0 10px var(--slider-color, #4facfe);
+}
+
+.mood-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--slider-color, #4facfe);
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 0 10px var(--slider-color, #4facfe);
+}
+
+.mood-display {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mood-value {
+  font-size: 18px;
+  font-weight: bold;
+  text-shadow: 0 0 10px currentColor;
+}
+
+.mood-text {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+}
+
+/* Emotions Section */
+.emotions-section {
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(255, 165, 0, 0.1));
+}
+
+.emotions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.emotion-tag {
+  padding: 10px 15px;
+  border: 2px solid rgba(79, 172, 254, 0.3);
+  border-radius: 20px;
+  background: transparent;
+  color: #ffffff;
+  font-family: 'Orbitron', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.emotion-tag:hover {
+  transform: translateY(-2px);
+  border-color: var(--emotion-color);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.emotion-tag.active {
+  background: var(--emotion-color);
+  color: #000000;
+  box-shadow: 0 0 15px var(--emotion-color);
+  font-weight: bold;
+}
+
+/* Metrics Section */
+.metrics-section {
+  background: linear-gradient(135deg, rgba(108, 92, 231, 0.1), rgba(116, 185, 255, 0.1));
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.metric-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.metric-label {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.metric-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.1);
+  outline: none;
+  cursor: pointer;
+}
+
+.metric-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #4facfe;
+  cursor: pointer;
+  box-shadow: 0 0 8px #4facfe;
+}
+
+.metric-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #4facfe;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 0 8px #4facfe;
+}
+
+.system-select {
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(79, 172, 254, 0.3);
+  border-radius: 5px;
+  color: #ffffff;
+  font-family: 'Orbitron', monospace;
+  font-size: 14px;
+}
+
+.system-select:focus {
+  border-color: #4facfe;
+  box-shadow: 0 0 10px rgba(79, 172, 254, 0.3);
+}
+
+/* Text Section */
+.text-section {
+  background: linear-gradient(135deg, rgba(0, 184, 148, 0.1), rgba(0, 206, 201, 0.1));
+}
+
+.textarea-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.textarea-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.textarea-label {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.system-textarea {
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(79, 172, 254, 0.3);
+  border-radius: 5px;
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  resize: vertical;
+  min-height: 80px;
+}
+
+.system-textarea:focus {
+  border-color: #4facfe;
+  box-shadow: 0 0 10px rgba(79, 172, 254, 0.3);
+  outline: none;
+}
+
+.system-textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Actions */
+.journal-actions {
+  margin-top: 30px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+}
+
+.action-buttons .system-button {
+  min-width: 150px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .mood-tracker {
+    grid-template-columns: 1fr;
+  }
+  
+  .emotions-grid {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  }
+  
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .textarea-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+  }
+  
+  .action-buttons .system-button {
+    min-width: auto;
+  }
+}

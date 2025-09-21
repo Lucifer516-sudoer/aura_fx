@@ -1,0 +1,142 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - heading "MONARCH'S GRIMOIRE" [level=1] [ref=e6]
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "OVERVIEW" [ref=e9]:
+            - /url: "#"
+        - listitem [ref=e10]:
+          - link "ARCHIVE" [ref=e11]:
+            - /url: "#"
+  - main [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - heading "HUNTER'S OVERVIEW" [level=1] [ref=e15]
+        - paragraph [ref=e16]: "[MONITORING POWER FLUCTUATIONS AND DUNGEON PERFORMANCE]"
+      - generic [ref=e17]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - heading "[POWER LEVEL FLUCTUATION]" [level=3] [ref=e21]
+            - separator [ref=e22]
+          - img [ref=e25]
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - heading "[SYSTEM STATUS]" [level=3] [ref=e30]
+              - separator [ref=e31]
+            - generic [ref=e33]:
+              - generic [ref=e34]:
+                - generic [ref=e35]: CURRENT POWER
+                - generic [ref=e37]: $10,000.00
+              - generic [ref=e38]:
+                - generic [ref=e39]: TOTAL EXP GAINED
+                - generic [ref=e41]: +$0.00
+              - generic [ref=e42]:
+                - generic [ref=e43]: DUNGEON CLEAR RATE
+                - generic [ref=e44]: 0.0%
+              - generic [ref=e45]:
+                - generic [ref=e46]: RAIDS LOGGED
+                - generic [ref=e47]: "0"
+          - generic [ref=e48]:
+            - generic [ref=e49]:
+              - heading "[POWER METRICS]" [level=3] [ref=e50]
+              - separator [ref=e51]
+            - generic [ref=e53]:
+              - generic [ref=e54]:
+                - generic [ref=e55]: "POWER GAIN:"
+                - generic [ref=e56]: 0.00%
+              - generic [ref=e57]:
+                - generic [ref=e58]: "AVG RAID VALUE:"
+                - generic [ref=e59]: $0.00
+              - generic [ref=e60]:
+                - generic [ref=e61]: "POWER FACTOR:"
+                - generic [ref=e62]: 1.00x
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - heading "[HUNTER STATUS WINDOW]" [level=3] [ref=e66]
+            - separator [ref=e67]
+          - generic [ref=e69]:
+            - generic [ref=e70]:
+              - heading "[HUNTER PROFILE]" [level=4] [ref=e71]
+              - generic [ref=e72]:
+                - generic [ref=e73]: "Hunter Name:"
+                - generic [ref=e74]: Test Hunter
+              - generic [ref=e75]:
+                - generic [ref=e76]: "Level:"
+                - generic [ref=e77]: "1"
+              - generic [ref=e78]:
+                - generic [ref=e79]: "Experience Points:"
+                - generic [ref=e81]: $0.00
+            - generic [ref=e82]:
+              - heading "[POWER STATISTICS]" [level=4] [ref=e83]
+              - generic [ref=e84]:
+                - generic [ref=e85]: "Current Mana:"
+                - generic [ref=e87]: $10,000.00
+              - generic [ref=e88]:
+                - generic [ref=e89]: "Total Power Gained:"
+                - generic [ref=e91]: +$0.00
+              - generic [ref=e92]:
+                - generic [ref=e93]: "Power Growth:"
+                - generic [ref=e94]: 0.0%
+            - generic [ref=e95]:
+              - heading "[BATTLE STATISTICS]" [level=4] [ref=e96]
+              - generic [ref=e97]:
+                - generic [ref=e98]: "Raids Completed:"
+                - generic [ref=e99]: "0"
+              - generic [ref=e101]: "Active Dungeons:"
+              - generic [ref=e102]:
+                - generic [ref=e103]: "Victory Rate:"
+                - generic [ref=e104]: 0.0%
+        - generic [ref=e105]:
+          - generic [ref=e106]:
+            - heading "[PERFORMANCE METRICS]" [level=3] [ref=e107]
+            - separator [ref=e108]
+          - generic [ref=e110]:
+            - generic [ref=e111]:
+              - heading "[COMBAT EFFICIENCY]" [level=4] [ref=e112]
+              - generic [ref=e113]:
+                - generic [ref=e114]: "Average Victory Loot:"
+                - generic [ref=e115]: $0.00
+              - generic [ref=e116]:
+                - generic [ref=e117]: "Average Defeat Cost:"
+                - generic [ref=e118]: $0.00
+              - generic [ref=e119]:
+                - generic [ref=e120]: "Risk/Reward Ratio:"
+                - generic [ref=e121]: 0.00:1
+              - generic [ref=e122]:
+                - generic [ref=e123]: "Profit Factor:"
+                - generic [ref=e124]: "0.00"
+            - generic [ref=e125]:
+              - heading "[STREAK ANALYSIS]" [level=4] [ref=e126]
+              - generic [ref=e127]:
+                - generic [ref=e128]: "Current Streak:"
+                - generic [ref=e129]: No Active Streak
+              - generic [ref=e130]:
+                - generic [ref=e131]: "Longest Win Streak:"
+                - generic [ref=e132]: "0"
+              - generic [ref=e133]:
+                - generic [ref=e134]: "Longest Loss Streak:"
+                - generic [ref=e135]: "0"
+            - generic [ref=e136]:
+              - heading "[EXTREME VALUES]" [level=4] [ref=e137]
+              - generic [ref=e138]:
+                - generic [ref=e139]: "Largest Victory:"
+                - generic [ref=e140]: $0.00
+              - generic [ref=e141]:
+                - generic [ref=e142]: "Largest Defeat:"
+                - generic [ref=e143]: $0.00
+              - generic [ref=e144]:
+                - generic [ref=e145]: "Max Injury (Drawdown):"
+                - generic [ref=e146]: 0.0%
+        - generic [ref=e147]:
+          - generic [ref=e148]:
+            - heading "[MONSTER KILL STATISTICS]" [level=3] [ref=e149]
+            - separator [ref=e150]
+          - paragraph [ref=e153]: No monster encounters recorded yet. Begin your first raid to see statistics.
+  - generic [ref=e155] [cursor=pointer]: "[HUNTER PROTOCOL ACTIVATED]"
+```

@@ -1,0 +1,600 @@
+/* ========================================
+   MONARCH'S GRIMOIRE - THE SYSTEM'S DESIGN
+   ======================================== */
+
+:root {
+  /* The Essence of Mana - Color Palette */
+  --color-abyss: #0A0A1A;
+  --color-slate: #101128;
+  --color-mana-purple: #7F5AF0;
+  --color-monarch-gold: #FFD700;
+  --color-electric-blue: #00BFFF;
+  --color-crimson-red: #DC143C;
+  --color-ghost-white: #F8F8FF;
+  --color-system-gray: #8D99AE;
+
+  /* Typography - The System's Voice */
+  font-family: 'Orbitron', monospace;
+  font-weight: 400;
+  line-height: 1.4;
+  
+  /* System-wide settings */
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-abyss);
+  color: var(--color-ghost-white);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Typography System */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 2rem;
+  line-height: 1.3;
+}
+
+h3 {
+  font-size: 1.5rem;
+  line-height: 1.4;
+}
+
+p, span, div {
+  font-weight: 400;
+}
+
+.monospace {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* The Glow Effects - Core System Visual */
+.glow-border {
+  border: 1px solid var(--color-mana-purple);
+  box-shadow: 
+    0 0 5px var(--color-mana-purple),
+    0 0 10px var(--color-mana-purple),
+    inset 0 0 3px rgba(127, 90, 240, 0.5);
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.glow-border:hover {
+  box-shadow: 
+    0 0 8px var(--color-mana-purple),
+    0 0 15px var(--color-mana-purple),
+    inset 0 0 5px rgba(127, 90, 240, 0.7);
+}
+
+.glow-text-positive {
+  color: var(--color-electric-blue);
+  text-shadow: 
+    0 0 4px var(--color-electric-blue), 
+    0 0 8px var(--color-electric-blue);
+}
+
+.glow-text-negative {
+  color: var(--color-crimson-red);
+  text-shadow: 
+    0 0 4px var(--color-crimson-red), 
+    0 0 8px var(--color-crimson-red);
+}
+
+.glow-text-gold {
+  color: var(--color-monarch-gold);
+  text-shadow: 
+    0 0 4px var(--color-monarch-gold), 
+    0 0 8px var(--color-monarch-gold);
+}
+
+/* System Panels */
+.system-panel {
+  background-color: var(--color-slate);
+  border-radius: 0; /* NO ROUNDED CORNERS */
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+  padding: 1.5rem;
+  position: relative;
+}
+
+/* System Buttons */
+.system-button {
+  background: transparent;
+  border-radius: 0; /* NO ROUNDED CORNERS */
+  border: 1px solid var(--color-mana-purple);
+  color: var(--color-mana-purple);
+  cursor: pointer;
+  font-family: 'Orbitron', monospace;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 0.8rem 1.6rem;
+  text-transform: uppercase;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 
+    0 0 5px var(--color-mana-purple),
+    0 0 10px var(--color-mana-purple);
+}
+
+.system-button:hover {
+  background-color: rgba(127, 90, 240, 0.2);
+  color: var(--color-ghost-white);
+  box-shadow: 
+    0 0 8px var(--color-mana-purple),
+    0 0 15px var(--color-mana-purple);
+}
+
+.system-button:active {
+  transform: scale(0.98);
+  box-shadow: 
+    inset 0 0 10px var(--color-mana-purple),
+    0 0 5px var(--color-mana-purple);
+}
+
+.system-button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.system-button:disabled:hover {
+  background-color: transparent;
+  color: var(--color-mana-purple);
+  transform: none;
+}
+
+/* System Inputs */
+.system-input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--color-system-gray);
+  border-radius: 0;
+  color: var(--color-ghost-white);
+  font-family: 'Orbitron', monospace;
+  font-size: 1rem;
+  outline: none;
+  padding: 0.8rem 0;
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+}
+
+.system-input:focus {
+  border-bottom-color: var(--color-mana-purple);
+  box-shadow: 0 2px 0 var(--color-mana-purple);
+}
+
+.system-input::placeholder {
+  color: var(--color-system-gray);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Layout Utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-1 { gap: 0.25rem; }
+.gap-2 { gap: 0.5rem; }
+.gap-3 { gap: 0.75rem; }
+.gap-4 { gap: 1rem; }
+.gap-6 { gap: 1.5rem; }
+.gap-8 { gap: 2rem; }
+
+/* Grid Utilities */
+.grid {
+  display: grid;
+}
+
+.grid-cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Spacing Utilities */
+.p-1 { padding: 0.25rem; }
+.p-2 { padding: 0.5rem; }
+.p-3 { padding: 0.75rem; }
+.p-4 { padding: 1rem; }
+.p-6 { padding: 1.5rem; }
+.p-8 { padding: 2rem; }
+
+.m-1 { margin: 0.25rem; }
+.m-2 { margin: 0.5rem; }
+.m-3 { margin: 0.75rem; }
+.m-4 { margin: 1rem; }
+.m-6 { margin: 1.5rem; }
+.m-8 { margin: 2rem; }
+
+/* Text Utilities */
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-left { text-align: left; }
+
+.text-sm { font-size: 0.875rem; }
+.text-base { font-size: 1rem; }
+.text-lg { font-size: 1.125rem; }
+.text-xl { font-size: 1.25rem; }
+.text-2xl { font-size: 1.5rem; }
+.text-3xl { font-size: 1.875rem; }
+.text-4xl { font-size: 2.25rem; }
+
+/* Modal backdrop with scan-line effect */
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-backdrop::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    linear-gradient(
+      90deg,
+      transparent 98%,
+      rgba(127, 90, 240, 0.1) 100%
+    ),
+    linear-gradient(
+      0deg,
+      transparent 98%,
+      rgba(127, 90, 240, 0.1) 100%
+    );
+  background-size: 20px 20px;
+  animation: scanlines 4s linear infinite;
+}
+
+@keyframes scanlines {
+  0% { background-position: 0 0, 0 0; }
+  100% { background-position: 20px 20px, 20px 20px; }
+}
+
+/* Separator lines */
+.system-separator {
+  border: none;
+  height: 1px;
+  background-color: rgba(127, 90, 240, 0.3);
+  margin: 1rem 0;
+}
+
+/* Scroll bars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-abyss);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-mana-purple);
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(127, 90, 240, 0.8);
+}
+
+/* Animated Number Effects */
+.animated-number {
+  transition: all 0.3s ease-in-out;
+}
+
+.animated-number.animating {
+  text-shadow: 
+    0 0 8px currentColor,
+    0 0 16px currentColor;
+  transform: scale(1.05);
+}
+
+/* Power Level Pulse Animation */
+@keyframes powerPulse {
+  0%, 100% {
+    text-shadow: 
+      0 0 5px currentColor,
+      0 0 10px currentColor;
+  }
+  50% {
+    text-shadow: 
+      0 0 10px currentColor,
+      0 0 20px currentColor,
+      0 0 30px currentColor;
+  }
+}
+
+.power-pulse {
+  animation: powerPulse 2s ease-in-out infinite;
+}
+
+/* Notification System */
+.notification {
+  position: fixed;
+  top: 2rem;
+  right: 2rem;
+  z-index: 1100;
+  background-color: var(--color-slate);
+  border: 1px solid var(--color-mana-purple);
+  box-shadow: 
+    0 0 15px var(--color-mana-purple),
+    0 0 25px var(--color-mana-purple);
+  padding: 1rem 1.5rem;
+  color: var(--color-ghost-white);
+  font-family: 'Orbitron', monospace;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  animation: notificationSlide 0.5s ease-out;
+}
+
+@keyframes notificationSlide {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.notification.success {
+  border-color: var(--color-electric-blue);
+  box-shadow: 
+    0 0 15px var(--color-electric-blue),
+    0 0 25px var(--color-electric-blue);
+}
+
+.notification.error {
+  border-color: var(--color-crimson-red);
+  box-shadow: 
+    0 0 15px var(--color-crimson-red),
+    0 0 25px var(--color-crimson-red);
+}
+
+/* Loading Spinner */
+.system-spinner {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(127, 90, 240, 0.3);
+  border-radius: 50%;
+  border-top-color: var(--color-mana-purple);
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Hover Effects for Interactive Elements */
+.interactive-glow:hover {
+  filter: drop-shadow(0 0 8px var(--color-mana-purple));
+  transform: scale(1.02);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Focus styles for accessibility */
+.system-button:focus-visible,
+.system-input:focus-visible,
+.nav-link:focus-visible {
+  outline: 2px solid var(--color-monarch-gold);
+  outline-offset: 2px;
+}
+
+/* Selection styles */
+::selection {
+  background-color: rgba(127, 90, 240, 0.3);
+  color: var(--color-ghost-white);
+}
+
+/* Hunter Level Up Animation */
+@keyframes levelUp {
+  0% {
+    transform: scale(1);
+    filter: brightness(1);
+  }
+  25% {
+    transform: scale(1.1);
+    filter: brightness(1.5);
+    text-shadow: 
+      0 0 20px var(--color-monarch-gold),
+      0 0 40px var(--color-monarch-gold);
+  }
+  50% {
+    transform: scale(1.05);
+    filter: brightness(1.3);
+  }
+  75% {
+    transform: scale(1.08);
+    filter: brightness(1.4);
+  }
+  100% {
+    transform: scale(1);
+    filter: brightness(1);
+  }
+}
+
+.level-up-animation {
+  animation: levelUp 2s ease-in-out;
+}
+
+/* Trade Success/Failure Animations */
+@keyframes tradeSuccess {
+  0% {
+    background-color: transparent;
+  }
+  50% {
+    background-color: rgba(0, 191, 255, 0.2);
+    box-shadow: 0 0 30px var(--color-electric-blue);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+@keyframes tradeFailure {
+  0% {
+    background-color: transparent;
+  }
+  50% {
+    background-color: rgba(220, 20, 60, 0.2);
+    box-shadow: 0 0 30px var(--color-crimson-red);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+.trade-success {
+  animation: tradeSuccess 1.5s ease-in-out;
+}
+
+.trade-failure {
+  animation: tradeFailure 1.5s ease-in-out;
+}
+
+/* Mana Restoration Effect */
+@keyframes manaRestore {
+  0% {
+    filter: brightness(1);
+    transform: scale(1);
+  }
+  33% {
+    filter: brightness(1.3) saturate(1.5);
+    transform: scale(1.02);
+  }
+  66% {
+    filter: brightness(1.1) saturate(1.2);
+    transform: scale(1.01);
+  }
+  100% {
+    filter: brightness(1);
+    transform: scale(1);
+  }
+}
+
+.mana-restore {
+  animation: manaRestore 2s ease-in-out;
+}
+
+/* System Boot Sequence Effects */
+@keyframes systemInit {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.system-init {
+  animation: systemInit 0.8s ease-out;
+}
+
+/* Data Loading Effect */
+@keyframes dataLoad {
+  0% {
+    opacity: 0.3;
+    transform: scaleX(0);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scaleX(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+.data-loading {
+  animation: dataLoad 1s ease-out;
+}
+
+/* Combat Ready State */
+@keyframes combatReady {
+  0%, 100% {
+    border-color: var(--color-mana-purple);
+    box-shadow: 0 0 5px var(--color-mana-purple);
+  }
+  25% {
+    border-color: var(--color-electric-blue);
+    box-shadow: 0 0 15px var(--color-electric-blue);
+  }
+  50% {
+    border-color: var(--color-monarch-gold);
+    box-shadow: 0 0 20px var(--color-monarch-gold);
+  }
+  75% {
+    border-color: var(--color-electric-blue);
+    box-shadow: 0 0 15px var(--color-electric-blue);
+  }
+}
+
+.combat-ready {
+  animation: combatReady 3s ease-in-out infinite;
+}
